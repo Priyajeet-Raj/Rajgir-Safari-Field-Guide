@@ -1,0 +1,6 @@
+{
+  "name": "Rajgir Safari Field Guide",
+  "description": "An independent, bilingual, offline-first digital wildlife companion and field guide for visitors exploring Rajgir Zoo Safari in Bihar, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

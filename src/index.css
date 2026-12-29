@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-deep: #102B25;
+  --color-forest: #173D32;
+  --color-sage: #819783;
+  --color-ivory: #F6F4EC;
+  --color-sand: #E7DFCE;
+  --color-gold: #C6A66B;
+  --color-charcoal: #252B27;
+
+  --font-serif: "Playfair Display", "Noto Sans Devanagari", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "DM Sans", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #F6F4EC;
+  color: #252B27;
+}
+
+html[lang="hi"] body {
+  font-family: "Noto Sans Devanagari", "DM Sans", sans-serif;
+}
+
+.font-editorial {
+  font-family: "Playfair Display", "Noto Sans Devanagari", Georgia, serif;
+}
+
+html[lang="hi"] .font-editorial {
+  font-family: "Noto Sans Devanagari", "Playfair Display", Georgia, serif;
+  font-weight: 600;
+}
+
+/* Smooth safe-area bottom padding for mobile PWA standalone mode */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Editorial drop cap */
+.editorial-dropcap::first-letter {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 3.1rem;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.2rem;
+  color: #102B25;
+  font-weight: 600;
+}
+
+html[lang="hi"] .editorial-dropcap::first-letter {
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-size: inherit;
+  float: none;
+  margin-right: 0;
+  margin-top: 0;
+  line-height: inherit;
+  color: inherit;
+  font-weight: inherit;
+}
+
+/* Accessible focus rings */
+*:focus-visible {
+  outline: 2px solid #C6A66B;
+  outline-offset: 2px;
+}
+
+/* Subtle compositor-only fade transition */
+@keyframes safariFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-safari-in {
+  animation: safariFadeIn 260ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-safari-in {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle scrollbar hiding for horizontal filter bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
