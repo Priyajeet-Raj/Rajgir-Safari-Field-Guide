@@ -1039,10 +1039,10 @@ export const SPECIES_DATA: SpeciesRecord[] = [
       hi: 'संदर्भ विवरणों में उल्लिखित; सक्रिय उपस्थिति की पुष्टि आधिकारिक केंद्रीय चिड़ियाघर प्राधिकरण सूची से की जानी चाहिए।',
     },
     zoneAssociation: ['herbivore-safari'],
-    illustrationKey: 'wild_boar',
+    image: '/src/assets/images/species_wild_boar_1798546406099.jpg',
     imageAlt: {
-      en: 'Natural history field plate illustration of a wild boar',
-      hi: 'जंगली सुअर का प्रकृति-इतिहास चित्रण',
+      en: 'Indian wild boar foraging along an earthen Sal forest trail covered in dry leaves',
+      hi: 'सूखी पत्तियों से ढकी साल जंगल की पगडंडी पर भोजन खोजता भारतीय जंगली सुअर',
     },
     sources: [
       {...IUCN_REF, title: 'Sus scrofa Red List Assessment', date: '2008'},
@@ -1217,10 +1217,10 @@ export const SPECIES_DATA: SpeciesRecord[] = [
       hi: 'राजगीर ज़ू सफ़ारी पोर्टल पर एग्ज़ोटिक एवियरी के जलीय पक्षी तालाब में उल्लिखित।',
     },
     zoneAssociation: ['exotic-aviary'],
-    illustrationKey: 'black_swan',
+    image: '/src/assets/images/species_black_swan_1798546404283.jpg',
     imageAlt: {
-      en: 'Natural history field plate illustration of a black swan',
-      hi: 'काले हंस (ब्लैक स्वान) का प्रकृति-इतिहास चित्रण',
+      en: 'Black swan with dark plumage and red bill gliding across a reed-lined pond',
+      hi: 'सरकंडों से घिरे शांत तालाब में तैरता लाल चोंच वाला काला हंस',
     },
     sources: [BIHAR_REF, {...IUCN_REF, title: 'Cygnus atratus Red List Reference'}],
     verificationStatus: 'verified_official',
